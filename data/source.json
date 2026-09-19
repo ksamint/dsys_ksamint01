@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/ksamint/tableai_designaha",
+  "commit": "17e8486df5cc2896049164fdef9c876e5790897b",
+  "folder": "ksamint",
+  "brandApi": "https://apuch.art/api/brands/ksamint.json",
+  "retrievedAt": "2026-09-19T14:50:19.993227+00:00",
+  "files": {
+    "ksamint/README.md": "4accc87fc8322ba3f157dc786dff890a2b4faf316f8978cd3c0744eb904efec5",
+    "ksamint/private/README.md": "a3d653fc9b85638d5ed78e58c9a8bf33166e51c7ac86bbc4992a07677608f4d7"
+  }
+}

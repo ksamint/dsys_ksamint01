@@ -1,0 +1,18 @@
+{
+  "mode": "light",
+  "primary": "#0F4B42",
+  "accent": "#7EDBC6",
+  "secondary": "#8DAAA2",
+  "surface": "#F3FAF7",
+  "paper": "#FFFFFF",
+  "ink": "#12231F",
+  "muted": "#60756F",
+  "line": "rgba(15, 75, 66, 0.16)",
+  "keywords": [
+    "mint",
+    "clarity",
+    "verification",
+    "fresh intelligence",
+    "clear judgment"
+  ]
+}
