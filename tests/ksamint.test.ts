@@ -43,3 +43,7 @@ test('the guide names the same values as the tokens', () => {
   for (const c of guide.match(/#[0-9A-Fa-f]{6}\b/g)!) assert.ok(known.has(c), c);
   for (const c of GRADIENT) assert.equal(guide.split(c).length - 1, 2, `${c} in both languages`);
 });
+test('the page shows the brand and does not recite its rules', () => {
+  const words = readFileSync(new URL('../index.html', import.meta.url), 'utf8').replace(/<(script|style)[\s\S]*?<\/\1>|<[^>]+>/g, ' ');
+  for (const w of ['gradient', 'White, black', '渐变', '白、黑', 'soft colour', '留白']) assert.ok(!words.includes(w), w);
+});

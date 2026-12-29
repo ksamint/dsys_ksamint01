@@ -8,11 +8,16 @@ ksamint is an IP for clear judgment, information verification, and lightweight i
 
 - English name: **ksamint**, always lower case. Chinese name: **查明**. Together: `ksamint 查明`
 - Main language: English
-- Character: abstract, philosophical, high in contrast, very simple
+
+### The idea
+
+查 is to look closely. 明 is clear, and it is also light.
+
+Things begin in grey. Someone looks, and what they looked at becomes clear. Black is what has been checked and written down. White light already holds every colour, so colour is what white paper gives back when you look long enough.
+
+The brand is that moment, and it should be seen, not explained. Never print these rules, or a list of the colours, on a piece.
 
 ### 1. Colour
-
-White, black, grey, or a gradient of many soft colours. Nothing else.
 
 | | Value | Use |
 |---|---|---|
@@ -21,7 +26,7 @@ White, black, grey, or a gradient of many soft colours. Nothing else.
 | Grey | `#5E5E5E` `#8C8C8C` `#B4B4B4` `#D6D6D6` `#E4E4E4` `#EBEBEB` `#F6F6F6` | Small text, a second ink, lines, quiet areas |
 | Gradient | `#D68C9D` `#D2956C` `#B9A35F` `#75B68A` `#6FACD9` `#A39BDB` `#CA8EBA` | One drawing |
 
-Every hue in the gradient has the same lightness (0.72) and the same low strength (0.092) in OKLCH. That is what keeps it colourful without being bright. Take another hue from the same rule, never by eye.
+No other colour is used. Every hue has the same lightness (0.72) and strength (0.092) in OKLCH, so no hue is louder than another. Take another hue from the same rule, never by eye.
 
 ### 2. The draw
 
@@ -68,11 +73,16 @@ Use ksamint when the task is to check, clarify, compare sources, or turn uncerta
 
 - 英文名：**ksamint**，一律小写。中文名：**查明**。合用时写作 `ksamint 查明`
 - 主要语言：英文
-- 气质：抽象、哲学、高对比、极简
+
+### 由来
+
+查，是看仔细。明，是清楚，也是光。
+
+事情一开始是灰的。有人去看，看过的地方就清楚了。黑，是查过、写下来的。白光里本来就有所有的颜色，所以彩色是白纸在你看得够久之后还给你的。
+
+这个品牌就是那一刻，要让人看见，不要解释。不要把这些规则或颜色清单印在作品上。
 
 ### 一、颜色
-
-只有白、黑、灰，或一道柔和的多彩渐变。
 
 | | 色值 | 用处 |
 |---|---|---|
@@ -81,7 +91,7 @@ Use ksamint when the task is to check, clarify, compare sources, or turn uncerta
 | 灰 | `#5E5E5E` `#8C8C8C` `#B4B4B4` `#D6D6D6` `#E4E4E4` `#EBEBEB` `#F6F6F6` | 小字、第二种墨色、线条、安静的底 |
 | 渐变 | `#D68C9D` `#D2956C` `#B9A35F` `#75B68A` `#6FACD9` `#A39BDB` `#CA8EBA` | 只用于图形 |
 
-渐变里每个色相的明度（0.72）和强度（0.092）都相同（OKLCH），所以色彩丰富而不刺眼。需要别的色相时按同一规则取，不凭眼睛调。
+不用其他颜色。每个色相的明度（0.72）和强度（0.092）都相同（OKLCH），没有哪个比别的更响。需要别的色相时按同一规则取，不凭眼睛调。
 
 ### 二、随机
 
