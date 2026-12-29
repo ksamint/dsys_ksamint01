@@ -3,7 +3,7 @@
   "folder": "ksamint",
   "name": "ksamint",
   "nativeName": "查明",
-  "description": "Clarity-oriented IP system for inquiry, verification, and fresh intelligence.",
+  "description": "IP for inquiry and verification. White, black, grey, or a gradient of many soft colours, with a great deal of empty space.",
   "officialWebsite": "",
   "mainLanguage": "en",
   "intro": {
@@ -17,21 +17,36 @@
   "primaryGuide": "ksamint/README.md",
   "theme": {
     "mode": "light",
-    "primary": "#0F4B42",
-    "accent": "#7EDBC6",
-    "secondary": "#8DAAA2",
-    "surface": "#F3FAF7",
+    "primary": "#111111",
+    "accent": "#5E5E5E",
+    "secondary": "#B4B4B4",
+    "surface": "#F6F6F6",
     "paper": "#FFFFFF",
-    "ink": "#12231F",
-    "muted": "#60756F",
-    "line": "rgba(15, 75, 66, 0.16)",
+    "ink": "#111111",
+    "muted": "#5E5E5E",
+    "line": "#D6D6D6",
     "keywords": [
-      "mint",
-      "clarity",
-      "verification",
-      "fresh intelligence",
+      "black, grey, white",
+      "soft colour gradient",
+      "empty space",
+      "one sentence, one drawing",
       "clear judgment"
-    ]
+    ],
+    "tones": [
+      "black",
+      "grey",
+      "colour"
+    ],
+    "gradient": [
+      "#D68C9D",
+      "#D2956C",
+      "#B9A35F",
+      "#75B68A",
+      "#6FACD9",
+      "#A39BDB",
+      "#CA8EBA"
+    ],
+    "gradientCss": "linear-gradient(to right, #D68C9D, #D2956C, #B9A35F, #75B68A, #6FACD9, #A39BDB, #CA8EBA)"
   },
   "classification": {
     "tracks": {
@@ -73,5 +88,5 @@
       ]
     }
   },
-  "designSystemUrl": "https://github.com/ksamint/dsys_ksamint"
+  "designSystemUrl": "https://github.com/ksamint/dsys_ksamint01"
 }

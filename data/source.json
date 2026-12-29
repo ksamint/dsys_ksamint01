@@ -1,4 +1,5 @@
 {
+  "note": "The first import, kept as a record. Since 2.0.0 (December 2026) this repository is the source: its own guide, tokens and drawings replace the imported ones.",
   "repository": "https://github.com/ksamint/tableai_designaha",
   "commit": "17e8486df5cc2896049164fdef9c876e5790897b",
   "folder": "ksamint",

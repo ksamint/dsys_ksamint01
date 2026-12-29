@@ -1,1 +1,434 @@
-[]
+[
+  {
+    "path": "ksamint/assets/forms/arch-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/arch-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "9b5ebcdf3fdeb619a2875233edc0b82a8cf1fae75888aa6e814e636a48504a24"
+  },
+  {
+    "path": "ksamint/assets/forms/arch-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/arch-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "df46e3e1beb898980d6ae5eb9a9057998241069d0c6df2ccf56e745e3c74346c"
+  },
+  {
+    "path": "ksamint/assets/forms/arch-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/arch-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "3fad750ef01ecfe549c6384ed30809799c31407b44d262c6548c6591b614c2f5"
+  },
+  {
+    "path": "ksamint/assets/forms/bands-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/bands-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "45634d29a157530e98acd635b7da253bc2b555f400b6dfb7993fc4deda19eda2"
+  },
+  {
+    "path": "ksamint/assets/forms/bands-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/bands-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "8f5a63749e93f5da5ab239f004c52b535a85bd42848e0912bf1f091154526fc6"
+  },
+  {
+    "path": "ksamint/assets/forms/bands-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/bands-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "83652d23ce1abcb94fa0606b748357abea18b894e226a9812dec1c829f9c2356"
+  },
+  {
+    "path": "ksamint/assets/forms/bars-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/bars-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "a1b0e6d88c9b0cb0bacb18b45091a99f338d915c56c519e6391a618588e5b64a"
+  },
+  {
+    "path": "ksamint/assets/forms/bars-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/bars-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "d5417d7d5e3b47b27985fab3d9f2db8900dcd398e64a67ba0e86a3f9fe9c9fee"
+  },
+  {
+    "path": "ksamint/assets/forms/bars-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/bars-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "aa09f078d4adf39444a62256ec9172b9d6f1054381304abee5f7f75c4b7dd356"
+  },
+  {
+    "path": "ksamint/assets/forms/crowd-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/crowd-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "ea4bb8a59f6427eb4b93b00ba59b49a69abd287e37639f9ed4d94d2f9d534731"
+  },
+  {
+    "path": "ksamint/assets/forms/crowd-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/crowd-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "7a7959ad62d7aec7d4159497dc5e6a8d6a2abab5e5f40afc03917adf3ce78db7"
+  },
+  {
+    "path": "ksamint/assets/forms/crowd-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/crowd-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "c3ed4f80a99a1f5bd4bd57bb8ed7ff1cdbb1341a7c80def7995a980f902adcb7"
+  },
+  {
+    "path": "ksamint/assets/forms/dice-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/dice-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "b998fc8aaedad2d1e98f96f6d1ef5f39beb7e771d41e27db1ee15b4bf67a3d2b"
+  },
+  {
+    "path": "ksamint/assets/forms/dice-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/dice-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "f517c65083f9f36c092c2f4cd51141176d3e096b4520b5657e58781f9fc7d2a9"
+  },
+  {
+    "path": "ksamint/assets/forms/dice-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/dice-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "251b2946b77ce1c3f0cb2fea0ef15cfdb9ac4954581611cff5237d1a7c0dee31"
+  },
+  {
+    "path": "ksamint/assets/forms/disc-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/disc-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "50c5478d2dfc59b56143413df19fa16bea25a65f48851b045db9923e76df05c8"
+  },
+  {
+    "path": "ksamint/assets/forms/disc-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/disc-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "d5705c0a165ab551e63eea5c23e337db4f7009034622f0727b9c3390e029b58f"
+  },
+  {
+    "path": "ksamint/assets/forms/disc-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/disc-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "5aa355ebc2067b3e21c962b2b83ca688c72fe3a4867614f2d2785254b4915830"
+  },
+  {
+    "path": "ksamint/assets/forms/fan-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/fan-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "fcb5f72d502e647bab1590073b0a8f9248fe48e3a7995ee91d32a4c8d9a610e8"
+  },
+  {
+    "path": "ksamint/assets/forms/fan-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/fan-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "90e002360ebb039755ffaa95c32e157ac294270952601e75302476fd8c96cd2e"
+  },
+  {
+    "path": "ksamint/assets/forms/fan-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/fan-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "1d2e23e03c3326d1c0e86bc100124db3d8c73efb179783aa28a03a76ff523456"
+  },
+  {
+    "path": "ksamint/assets/forms/grid-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/grid-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "0141744419be89df04612ada5b224963464395ece0110932f122b7309bb121ea"
+  },
+  {
+    "path": "ksamint/assets/forms/grid-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/grid-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "814c7f2e33e8380b3347fe874f835f40cece90313974f30adc5e944889eceb7f"
+  },
+  {
+    "path": "ksamint/assets/forms/grid-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/grid-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "94ccf8842feab7ae66e05424b02c84967ed82473101282f77b4f52a6921b8ce2"
+  },
+  {
+    "path": "ksamint/assets/forms/half-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/half-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "dbb976133bd88386c4a652062a99806e201051e0187a95e016484a78316a15ab"
+  },
+  {
+    "path": "ksamint/assets/forms/half-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/half-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "89af7043bfab08d854db48aba83a4ea454942224b98fbd43f44df531df2b8624"
+  },
+  {
+    "path": "ksamint/assets/forms/half-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/half-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "80d3f167c1fae9be51050650270e8026e3907ac71f783c8e8d9034e9ed6eafab"
+  },
+  {
+    "path": "ksamint/assets/forms/islands-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/islands-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "7bceaf3ee9ac2e8c92451619376af26dbcdf1fd4d1f585cf75a38ef65b06a5f0"
+  },
+  {
+    "path": "ksamint/assets/forms/islands-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/islands-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "7815f4e6db50df843c78d88f7f9b46b1864654060ceda525f3abef9744172a36"
+  },
+  {
+    "path": "ksamint/assets/forms/islands-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/islands-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "9bf93427515109dd18aa1512a2db4f7412964bcf136a3ddc8a1de54619aeeafa"
+  },
+  {
+    "path": "ksamint/assets/forms/lens-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/lens-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "f0a7afefda40a05666ca8428a0bb417b5dcb2affba1f1e6c5e2ec229fd0695ac"
+  },
+  {
+    "path": "ksamint/assets/forms/lens-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/lens-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "c6e96d9f07cd23e5cce70c0bf12d21cbe982780830c2ed1de9f2bcf2e3ae825a"
+  },
+  {
+    "path": "ksamint/assets/forms/lens-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/lens-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "e0e7d5d02b4d34147812cb2dc4ad45d0dbccd48f82b53c3a46cc797de0fbf6a3"
+  },
+  {
+    "path": "ksamint/assets/forms/loop-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/loop-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "07c3170f2b495a565b6423b2d211cbc212f75d3494b1f373ffb05eb50482f3d2"
+  },
+  {
+    "path": "ksamint/assets/forms/loop-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/loop-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "79dfe3e911f54ce515bbd48fc9113eb407c75672eddb31fbf39858522ba49061"
+  },
+  {
+    "path": "ksamint/assets/forms/loop-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/loop-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "dddb9f21c9f889780c4d84f7eed888e6bba7cda23c181870a90c95538e219a2d"
+  },
+  {
+    "path": "ksamint/assets/forms/modules-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/modules-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "c3ffef5e3103b3081b4cf9ec20fa8cc9930835151f9babf9255c43f889143ba7"
+  },
+  {
+    "path": "ksamint/assets/forms/modules-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/modules-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "354216fd5b92e900f8f097f00417b02c4e3176566267358c685c3ec675849177"
+  },
+  {
+    "path": "ksamint/assets/forms/modules-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/modules-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "4fe7a6a82f575d0ce62bd77e1511e40be8f53f3b0ce6e8c16a5da161d5df4ea1"
+  },
+  {
+    "path": "ksamint/assets/forms/net-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/net-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "c231581d007cfb9d991d86dac57293e9cb88fa6b34e01ecde972254f377de669"
+  },
+  {
+    "path": "ksamint/assets/forms/net-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/net-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "0f3b9afb8e08e2f52eb45df78d915b1eb5ca53eaad65df0c0ad2a8fdf9739331"
+  },
+  {
+    "path": "ksamint/assets/forms/net-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/net-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "aae4d61f15868c610e06bdea22d5b2c612166981106fc136adea14f07fbfb612"
+  },
+  {
+    "path": "ksamint/assets/forms/pair-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/pair-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "932480000314c3ec0cae238abed51f0ed9dfcad149b3b533f7329d54d9780c12"
+  },
+  {
+    "path": "ksamint/assets/forms/pair-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/pair-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "047d7044ba174de45835075620fa1ff4db78a0eeaef47ef0874d1957548eee37"
+  },
+  {
+    "path": "ksamint/assets/forms/pair-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/pair-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "0b771d9140d1c732de336d6b0bc48156a613367edfef3f6a54397b52823a9250"
+  },
+  {
+    "path": "ksamint/assets/forms/path-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/path-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "e3f2a5bedeee94a235a38e37d344516dd0a18106fb8f8f4fc4295d6ff3fdcd61"
+  },
+  {
+    "path": "ksamint/assets/forms/path-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/path-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "0af4b09aab937afc05f886133cf39409fd186308666d19a241e3169a844339ac"
+  },
+  {
+    "path": "ksamint/assets/forms/path-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/path-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "da6ee9ddd8576e3cef0c64bfbc8f3a1091acdbd13ac99fe3d7586580337bb40c"
+  },
+  {
+    "path": "ksamint/assets/forms/quote-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/quote-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "16c005348396980339fec9a1c85342475b698bffd86e524d51c71d0e3a534bfc"
+  },
+  {
+    "path": "ksamint/assets/forms/quote-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/quote-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "2c0fe5947e5005cc3eb287cd9c76db9a1e64a00c703988ffc61c90b9bd4ecfba"
+  },
+  {
+    "path": "ksamint/assets/forms/quote-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/quote-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "5b963d70b1509e11a9d944936f566c705af1459073767c9e6e3287452c37351e"
+  },
+  {
+    "path": "ksamint/assets/forms/ring-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/ring-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "20ecef226dfa045b7d42200baa4e21571af87a14f84d969388b01ba3b9e3be9e"
+  },
+  {
+    "path": "ksamint/assets/forms/ring-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/ring-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "2df400da2e80c761ad1467e21092b1320b2f150cd6e9639a546aae33c68ec19d"
+  },
+  {
+    "path": "ksamint/assets/forms/ring-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/ring-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "ccf17de8cd5ffe95489cfa99e39a8c5d7fe2f1e1a1d6a19e203195955855a08c"
+  },
+  {
+    "path": "ksamint/assets/forms/ripples-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/ripples-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "8261b029b04f429f6754c02eb11d13592d28485d155477ccd175c9676f77c50a"
+  },
+  {
+    "path": "ksamint/assets/forms/ripples-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/ripples-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "c28516c0d4e279947950c024a9ec9a46a97d3040eb3b35d76873b9f5cec9a5fd"
+  },
+  {
+    "path": "ksamint/assets/forms/ripples-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/ripples-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "cf5864e0aacc7db6ceaa694e329cc460ba54398053f98efe438986778ccf1438"
+  },
+  {
+    "path": "ksamint/assets/forms/scale-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/scale-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "4696d52c0a44f71de4754583cce922a663972c7facd92939de748abb93668cbe"
+  },
+  {
+    "path": "ksamint/assets/forms/scale-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/scale-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "3a8e814abe165f84934fb2ed829011ba05afbd9ea9510a0feaec6ccb93276f94"
+  },
+  {
+    "path": "ksamint/assets/forms/scale-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/scale-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "458cdb92edd40094166dbea2cbc1af897a26afc6973cedd721b3c1f3d747cad1"
+  },
+  {
+    "path": "ksamint/assets/forms/split-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/split-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "d4c4f081f1243a7dfa9743ed91a875166459cc4a8ebe733af6a12dcfedae99da"
+  },
+  {
+    "path": "ksamint/assets/forms/split-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/split-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "7b4efa136018524b2c5efad00b311f6205a7410da4f48f71ae64e0a6887cadd7"
+  },
+  {
+    "path": "ksamint/assets/forms/split-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/split-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "ebbebfc388e6bb83e4e43db27327616985bf76f071eaaf0d19b3cb93011f7ae5"
+  },
+  {
+    "path": "ksamint/assets/forms/stairs-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/stairs-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "a8308b9a97814dde0727a6d3ad11e5d386fbf31b2c47ed38e4893a9b32985916"
+  },
+  {
+    "path": "ksamint/assets/forms/stairs-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/stairs-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "1963668521d4d68595a55dcfebd62b11341afce5cdf63af371fc7c963a3748c2"
+  },
+  {
+    "path": "ksamint/assets/forms/stairs-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/stairs-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "fd8f97d8f9fa69a376391602c1f61be764b6a9ffbc3b4bd47f9ea2c7330218cb"
+  },
+  {
+    "path": "ksamint/assets/forms/triangle-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/triangle-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "f3c97ee03e0de4e755efd8993804b21005f416b4a7a5f0a7362bf75fe97bff9f"
+  },
+  {
+    "path": "ksamint/assets/forms/triangle-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/triangle-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "683e53e7534e3636678b0f541601194bb13b973eb71dd6d519ebc635633b97bc"
+  },
+  {
+    "path": "ksamint/assets/forms/triangle-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/triangle-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "00b63a3ba91a44a9dd8f66b4f40cdc66f991d67096bcf0e4d4d972758cc77fa2"
+  },
+  {
+    "path": "ksamint/assets/forms/wave-black.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/wave-black.svg",
+    "type": "image/svg+xml",
+    "sha256": "f9a97d2d4aff5fd91af34d810747f355cdce9de0428a6f666a55077805129893"
+  },
+  {
+    "path": "ksamint/assets/forms/wave-colour.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/wave-colour.svg",
+    "type": "image/svg+xml",
+    "sha256": "0c24894289336892caccf82c529aa7e6032479a7fbbc6f5e5855726bf485177b"
+  },
+  {
+    "path": "ksamint/assets/forms/wave-grey.svg",
+    "url": "https://raw.githubusercontent.com/ksamint/dsys_ksamint01/main/ksamint/assets/forms/wave-grey.svg",
+    "type": "image/svg+xml",
+    "sha256": "eb16f5e0fc42c8d30065fafd1c7961289bfba0938c98e464cc0c7da7a2bcf325"
+  }
+]

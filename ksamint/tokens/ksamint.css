@@ -1,0 +1,47 @@
+/* Generated from ksamint.tokens.json by scripts/build.ts. Do not edit. */
+:root {
+  color-scheme: light;
+  --ks-white: #FFFFFF;
+  --ks-black: #111111;
+  --ks-blackest: #000000;
+  --ks-grey-1: #F6F6F6;
+  --ks-grey-2: #EBEBEB;
+  --ks-grey-3: #E4E4E4;
+  --ks-grey-4: #D6D6D6;
+  --ks-grey-5: #B4B4B4;
+  --ks-grey-6: #8C8C8C;
+  --ks-grey-7: #5E5E5E;
+  --ks-hue-1: #D68C9D;
+  --ks-hue-2: #D2956C;
+  --ks-hue-3: #B9A35F;
+  --ks-hue-4: #75B68A;
+  --ks-hue-5: #6FACD9;
+  --ks-hue-6: #A39BDB;
+  --ks-hue-7: #CA8EBA;
+  --ks-gradient: linear-gradient(to right, #D68C9D, #D2956C, #B9A35F, #75B68A, #6FACD9, #A39BDB, #CA8EBA);
+  --ks-paper: #FFFFFF;
+  --ks-ink: #111111;
+  --ks-muted: #5E5E5E;
+  --ks-surface: #F6F6F6;
+  --ks-surface-2: #EBEBEB;
+  --ks-line: #D6D6D6;
+  --ks-serif: Newsreader, Georgia, "Noto Serif SC", "Songti SC", STSong, serif;
+  --ks-serif-hant: Newsreader, Georgia, "Noto Serif TC", "Songti TC", serif;
+  --ks-sans: Manrope, "Noto Sans SC", system-ui, sans-serif;
+  --ks-space-1: 8px;
+  --ks-space-2: 16px;
+  --ks-space-3: 24px;
+  --ks-space-4: 40px;
+  --ks-space-5: 64px;
+  --ks-space-6: 104px;
+  --ks-space-7: 168px;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --ks-paper: #0E0E0E;
+  --ks-ink: #F2F2F2;
+  --ks-muted: #A8A8A8;
+  --ks-surface: #181818;
+  --ks-surface-2: #242424;
+  --ks-line: #3A3A3A;
+}
