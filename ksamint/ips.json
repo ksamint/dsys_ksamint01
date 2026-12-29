@@ -1,0 +1,110 @@
+{
+  "$comment": "The IPs that stand on the ksamint page, and nothing else. This file is public: only add what visitors may already see.",
+  "layers": [
+    {
+      "id": "ground",
+      "name": { "zh": "学习", "en": "Learning" }
+    },
+    {
+      "id": "sight",
+      "name": { "zh": "预测", "en": "Prediction" }
+    },
+    {
+      "id": "people",
+      "name": { "zh": "联结", "en": "People" }
+    },
+    {
+      "id": "life",
+      "name": { "zh": "生活", "en": "Daily life" }
+    },
+    {
+      "id": "whole",
+      "name": { "zh": "All in one", "en": "All in one" }
+    }
+  ],
+  "ips": [
+    {
+      "id": "iptrust",
+      "layer": "ground",
+      "name": { "zh": "岁知社", "en": "IPTrust" },
+      "say": { "zh": "陪人和 IP 一起学习，一起成长。", "en": "How people and IPs keep learning and growing." },
+      "near": ["tableai", "apuch"]
+    },
+    {
+      "id": "tableai",
+      "layer": "sight",
+      "name": { "zh": "Table AI", "en": "Table AI" },
+      "say": { "zh": "看见每个行业接下来会发生什么。", "en": "Seeing what comes next in each industry." },
+      "near": ["iptrust", "tiansight", "apuch"]
+    },
+    {
+      "id": "opcglobal",
+      "layer": "people",
+      "name": { "zh": "OPC Global", "en": "OPC Global" },
+      "say": { "zh": "善用 AI，为更多人创造新的工作。", "en": "New work for more people in the age of AI." },
+      "site": "https://opcglobal.ai",
+      "near": ["apuch"]
+    },
+    {
+      "id": "apha",
+      "layer": "people",
+      "name": { "zh": "亚太艺术疗愈联盟", "en": "APHA" },
+      "say": { "zh": "连接艺术与身心疗愈。", "en": "Healing arts across Asia Pacific." },
+      "near": ["apuch"]
+    },
+    {
+      "id": "manaendless",
+      "layer": "people",
+      "name": { "zh": "无魔协会", "en": "MANA Endless" },
+      "say": { "zh": "二次元、游戏与幻想世界。", "en": "Anime, games and fantasy worlds." },
+      "near": ["apuch"]
+    },
+    {
+      "id": "tiansight",
+      "layer": "life",
+      "name": { "zh": "侍天", "en": "tiansight" },
+      "say": { "zh": "打造 AI 原生的餐饮组织。", "en": "AI native organizations for eating, drinking and gathering." },
+      "site": "https://tiansight.apuch.cn",
+      "near": ["tableai", "apuch"]
+    },
+    {
+      "id": "xiding",
+      "layer": "life",
+      "name": { "zh": "西顶文化", "en": "Xiding" },
+      "say": { "zh": "艺术、教育与生活方式。", "en": "Art, education and ways of living." }
+    },
+    {
+      "id": "kind",
+      "layer": "life",
+      "name": { "zh": "善渡科技", "en": "KiND" },
+      "say": { "zh": "让 AI 服务每一个人。", "en": "AI for all, not for few." },
+      "near": ["apuch"]
+    },
+    {
+      "id": "vanahom",
+      "layer": "life",
+      "name": { "zh": "凡纳弘途", "en": "VANAHOM" },
+      "say": { "zh": "酒店、旅居，以及围绕它们的服务。", "en": "Hotels, stays and the services around them." }
+    },
+    {
+      "id": "agem",
+      "layer": "life",
+      "name": { "zh": "游赋社", "en": "AGEM" },
+      "say": { "zh": "游历、文化体验与共创社区。", "en": "Travel, culture and a community that creates together." },
+      "near": ["apuch"]
+    },
+    {
+      "id": "1stepmore",
+      "layer": "life",
+      "name": { "zh": "壹目贯维", "en": "1stepmore" },
+      "say": { "zh": "清晰决策，精密执行。", "en": "Clear decisions, precise execution." },
+      "near": ["apuch"]
+    },
+    {
+      "id": "apuch",
+      "layer": "whole",
+      "name": { "zh": "APUCH", "en": "APUCH" },
+      "near": ["iptrust", "tableai", "opcglobal", "apha", "manaendless", "tiansight", "kind", "agem", "1stepmore"]
+    }
+  ]
+}

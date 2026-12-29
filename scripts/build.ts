@@ -76,11 +76,11 @@ put('data/brand.json', {
   ...brand, description, theme, designSystemUrl: repo, moodboard: board, assetKit: { ...brand.assetKit, moodboard: board },
   guides: [{ ...brand.guides[0], excerpt: plain.slice(0, 480), text: guide, html: marked.parse(guide) }, ...brand.guides.slice(1)],
   tokens: [{ path: 'ksamint/tokens/ksamint.tokens.json', format: 'json' }, { path: 'ksamint/tokens/ksamint.css', format: 'css' }],
-  editablePaths: ['ksamint/README.md', 'ksamint/private/README.md', 'ksamint/tokens/ksamint.tokens.json', 'src/ksamint.ts'],
+  editablePaths: ['ksamint/README.md', 'ksamint/private/README.md', 'ksamint/tokens/ksamint.tokens.json', 'src/ksamint.ts', 'src/field.ts', 'ksamint/ips.json'],
 });
 
 // ───────── the page ─────────
-write('index.html', page(tokens, read('src/ksamint.ts')));
+write('index.html', page(tokens, read('src/ksamint.ts'), read('src/field.ts')));
 
 if (stale.length) { console.error(`Stale, run npm run build:\n  ${stale.join('\n  ')}`); process.exit(1); }
 console.log(check ? 'Every generated file is current.' : `Built ${FORMS.length * TONES.length} drawings, the CSS, the data files and the page.`);
