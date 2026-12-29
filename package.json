@@ -1,0 +1,13 @@
+{
+  "name": "dsys-ksamint",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "check": "tsc -p . && node scripts/build.ts --check",
+    "test": "npm run check && node --test tests/ksamint.test.ts"
+  },
+  "devDependencies": { "@types/node": "22.20.8", "marked": "16.4.1", "typescript": "5.9.3" }
+}

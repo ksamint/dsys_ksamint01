@@ -1,0 +1,40 @@
+{
+  "$description": "ksamint 查明. The one source of colour, type, space and shape. Everything else in this repository is generated from it: npm run build.",
+  "color": {
+    "white": { "$value": "#FFFFFF", "$description": "The paper. Always the largest area." },
+    "black": { "$value": "#111111", "$description": "Words and drawings." },
+    "blackest": { "$value": "#000000", "$description": "The ground of a black cover. Nothing else." },
+    "grey-1": { "$value": "#F6F6F6", "$description": "A quiet area." },
+    "grey-2": { "$value": "#EBEBEB", "$description": "A selected or pressed area." },
+    "grey-3": { "$value": "#E4E4E4", "$description": "The ground of a grey cover." },
+    "grey-4": { "$value": "#D6D6D6", "$description": "Lines, and the marks that wait in a data drawing." },
+    "grey-5": { "$value": "#B4B4B4", "$description": "The second ink of a drawing." },
+    "grey-6": { "$value": "#8C8C8C", "$description": "A grey drawing. Never small text on white." },
+    "grey-7": { "$value": "#5E5E5E", "$description": "Small text: notes, sources, labels." }
+  },
+  "gradient": {
+    "$description": "Many hues, one lightness, one low strength, so no hue shouts. Any other hue is oklch(lightness strength hue).",
+    "lightness": 0.72,
+    "strength": 0.092,
+    "hues": [5, 55, 92, 154, 242, 290, 337]
+  },
+  "dark": {
+    "$description": "For screens a reader has set to dark. Cards, covers and print stay on white.",
+    "paper": "#0E0E0E", "ink": "#F2F2F2", "muted": "#A8A8A8", "surface": "#181818", "surface-2": "#242424", "line": "#3A3A3A"
+  },
+  "type": {
+    "serif": { "$value": "Newsreader, Georgia, \"Noto Serif SC\", \"Songti SC\", STSong, serif", "$description": "ksamint's own words: titles, the sentence on a card, the signature." },
+    "serif-hant": { "$value": "Newsreader, Georgia, \"Noto Serif TC\", \"Songti TC\", serif", "$description": "The same, in Traditional Chinese." },
+    "sans": { "$value": "Manrope, \"Noto Sans SC\", system-ui, sans-serif", "$description": "Long reading, labels and controls." },
+    "weight-title": { "$value": 500 },
+    "weight-text": { "$value": 400 }
+  },
+  "space": {
+    "empty": { "$value": 0.6, "$description": "At least this share of a card, cover or first screen stays empty." },
+    "margin": { "$value": 0.104, "$description": "Margin of a card, as a share of its width: 112 of 1080." },
+    "scale": { "$value": [8, 16, 24, 40, 64, 104, 168] }
+  },
+  "shape": {
+    "radius": { "$value": 0 }, "shadow": { "$value": "none" }, "line": { "$value": 1 }
+  }
+}
