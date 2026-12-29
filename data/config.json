@@ -3,7 +3,7 @@
   "folder": "ksamint",
   "name": "ksamint",
   "nativeName": "查明",
-  "description": "IP for inquiry and verification. White, black, grey, or a gradient of many soft colours, with a great deal of empty space.",
+  "description": "An IP for clear judgment, information verification, and lightweight intelligent collaboration.",
   "officialWebsite": "",
   "mainLanguage": "en",
   "intro": {
@@ -26,11 +26,11 @@
     "muted": "#5E5E5E",
     "line": "#D6D6D6",
     "keywords": [
-      "black, grey, white",
-      "soft colour gradient",
-      "empty space",
-      "one sentence, one drawing",
-      "clear judgment"
+      "clear judgment",
+      "verification",
+      "light",
+      "attention",
+      "empty space"
     ],
     "tones": [
       "black",

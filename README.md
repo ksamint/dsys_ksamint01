@@ -1,10 +1,8 @@
 # ksamint 查明 · Design system
 
-White, black, grey, or a gradient of many soft colours. One sentence, one drawing, and a great deal of empty space.
+查 is to look closely. 明 is clear, and it is also light.
 
-白、黑、灰，或一道柔和的多彩渐变。一句话，一个图形，大量留白。
-
-![The guide](docs/preview.png)
+![The first screen](docs/preview.png)
 
 ## Use it
 
@@ -14,7 +12,7 @@ White, black, grey, or a gradient of many soft colours. One sentence, one drawin
 | Colours, type and spacing | [ksamint.tokens.json](ksamint/tokens/ksamint.tokens.json) or [ksamint.css](ksamint/tokens/ksamint.css) |
 | A drawing as a file | [ksamint/assets/forms](ksamint/assets/forms): 24 forms in black, grey and colour |
 | Drawings in code | [src/ksamint.ts](src/ksamint.ts), TypeScript with no packages |
-| The guide as a page | `index.html`: download it and open it |
+| The brand on one page | `index.html`: download it, open it, and move over the dots |
 | Data for the catalogue | [data/](data): brand, theme, assets, classification |
 
 ```ts

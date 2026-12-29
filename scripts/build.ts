@@ -57,10 +57,10 @@ if (existsSync(dir)) for (const f of readdirSync(dir)) if (!files.has(f)) { if (
 // ───────── catalogue data ─────────  same names as before, so whatever reads them keeps working
 const theme = {
   mode: 'light', primary: c.black, accent: c['grey-7'], secondary: c['grey-5'], surface: c['grey-1'], paper: c.white, ink: c.black, muted: c['grey-7'], line: c['grey-4'],
-  keywords: ['black, grey, white', 'soft colour gradient', 'empty space', 'one sentence, one drawing', 'clear judgment'],
+  keywords: ['clear judgment', 'verification', 'light', 'attention', 'empty space'],
   tones: TONES, gradient: GRADIENT, gradientCss: gradient,
 };
-const repo = 'https://github.com/ksamint/dsys_ksamint01', description = 'IP for inquiry and verification. White, black, grey, or a gradient of many soft colours, with a great deal of empty space.';
+const repo = 'https://github.com/ksamint/dsys_ksamint01', description = 'An IP for clear judgment, information verification, and lightweight intelligent collaboration.';
 put('data/theme.json', theme);
 put('data/config.json', { ...json('data/config.json'), description, theme, designSystemUrl: repo });
 const guide = read('ksamint/README.md');
