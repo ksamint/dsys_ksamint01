@@ -41,7 +41,7 @@ At least 60% of a card, a cover or a first screen is empty. One sentence, one dr
 
 ### 4. Type
 
-Serif for ksamint's own words: Newsreader, with Noto Serif SC or TC. Sans for long reading and controls: Manrope, with Noto Sans SC. Words are black or `#5E5E5E`, never in colour.
+Serif for ksamint's own words: Newsreader, with Noto Serif SC or TC. Sans for long reading and controls: Manrope, with Noto Sans SC. Words are black or `#5E5E5E`, never in colour. 光和光 is the one exception (section 7).
 
 ### 5. Drawing
 
@@ -55,11 +55,17 @@ The data is the drawing. Show every single thing as a dot, a line or a length. W
 
 ksamint has no logo yet. The name is set in the serif, small, at the foot. Do not draw a mark for it. The square with a bar and a dot is the icon of the product Ksamint Writer, not ksamint's logo.
 
+ksamint has one line of its own: **光和光**, in English "Light and light". The first light is `#8C8C8C`, 和 is black, and the second light takes the whole gradient. Set it in the serif at 34 px or larger, on white, with no full stop. It is the only place where words take colour.
+
 ### 8. Family
 
 ksamint shares its typefaces and its quiet with 岁知社 IPTrust. IPTrust is warm paper and bronze. ksamint has no brand colour.
 
-### 9. Not ksamint
+### 9. The IPs
+
+The names on the page are in [ips.json](ips.json). Each IP has its own part of one field of dots. The one being read is in colour, the ones linked to it are black, and APUCH is the whole field. The drawing shows the links, so the page does not write them out.
+
+### 10. Not ksamint
 
 Mint and deep green (the September 2026 version, now retired). Gold, or any single brand colour. Strong or neon colour. Black fading to grey as "the gradient". More than one drawing on a card. Panels, badges, icons and decoration. Text over a drawing.
 
@@ -106,7 +112,7 @@ Use ksamint when the task is to check, clarify, compare sources, or turn uncerta
 
 ### 四、字体
 
-查明自己的话用衬线：Newsreader 配思源宋体。长文与界面用无衬线：Manrope 配思源黑体。文字只用黑色或 `#5E5E5E`，不用彩色。
+查明自己的话用衬线：Newsreader 配思源宋体。长文与界面用无衬线：Manrope 配思源黑体。文字只用黑色或 `#5E5E5E`，不用彩色。唯一的例外是「光和光」（见第七节）。
 
 ### 五、图形
 
@@ -120,11 +126,17 @@ Use ksamint when the task is to check, clarify, compare sources, or turn uncerta
 
 查明目前没有标志。落款用衬线小字写名字，放在下方，不要自行绘制标志。方块里一竖一点的图标属于产品 Ksamint Writer，不是查明的标志。
 
+查明有一句自己的话：**光和光**，英文写作 "Light and light"。第一个光用 `#8C8C8C`，和用黑色，第二个光用整道渐变。衬线，34 px 以上，放在白底上，句末不加句号。只有这里的文字可以用彩色。
+
 ### 八、同门
 
 查明与岁知社 IPTrust 用同样的字体，有同样的安静。岁知社是暖纸与古铜，查明没有品牌色。
 
-### 九、这些不是查明
+### 九、IP
+
+页面上的名字在 [ips.json](ips.json)。每个 IP 是同一片圆点里的一块：正在看的是彩色，与它有关的是黑色，APUCH 是整片。关系已经画出来了，页面上就不再写。
+
+### 十、这些不是查明
 
 薄荷绿与深绿（2026 年 9 月旧版，已停用）；金色或任何单一品牌色；高饱和或霓虹色；把黑到灰当作渐变；一张卡片放多个图形；面板、徽章、图标与装饰；文字压在图形上。
 

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
+import ips from '../ksamint/ips.json' with { type: 'json' };
 import tokens from '../ksamint/tokens/ksamint.tokens.json' with { type: 'json' };
 import { COVER, cover, field, FORMS, GRADIENT, hue, toneOf, tonesOf, TONES } from '../src/ksamint.ts';
 
@@ -46,4 +47,19 @@ test('the guide names the same values as the tokens', () => {
 test('the page shows the brand and does not recite its rules', () => {
   const words = readFileSync(new URL('../index.html', import.meta.url), 'utf8').replace(/<(script|style)[\s\S]*?<\/\1>|<[^>]+>/g, ' ');
   for (const w of ['gradient', 'White, black', '渐变', '白、黑', 'soft colour', '留白']) assert.ok(!words.includes(w), w);
+});
+test('the list of IPs is complete in both languages and holds nothing internal', () => {
+  const ids = new Set(ips.ips.map((p) => p.id)), layers = new Set(ips.layers.map((l) => l.id)), html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  assert.equal(ids.size, ips.ips.length);
+  for (const p of ips.ips as { id: string; layer: string; name: Record<string, string>; say?: Record<string, string>; site?: string; near?: string[] }[]) {
+    for (const k of Object.keys(p)) assert.ok(['id', 'layer', 'name', 'say', 'site', 'near'].includes(k), `${p.id}: ${k} does not belong in a public file`);
+    assert.ok(p.name.zh && p.name.en && (!p.say || (p.say.zh && p.say.en)) && layers.has(p.layer), p.id);
+    assert.ok(!p.site || p.site.startsWith('https://'), p.id);
+    for (const n of p.near ?? []) assert.ok(ids.has(n) && n !== p.id && ips.ips.find((x) => x.id === n)?.near?.includes(p.id), `${p.id} and ${n}`);
+    assert.ok(html.includes(`data-ip="${p.id}"`), p.id);
+  }
+});
+test('光和光 is grey, black and every colour', () => {
+  const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  assert.ok(html.includes('<i>光</i>和<i>光</i>') && html.includes(`linear-gradient(100deg,${GRADIENT.join(',')})`));
 });
